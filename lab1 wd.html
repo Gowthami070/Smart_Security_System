@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Login-zepto clone</title>
+<link rel="stylesheet"href="style.css">
+</head>
+<body style="display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;">
+<div class="container"style="text-align:center;width:360px">
+<h1> ⚡Zepto clone </h1>
+<h3> welcome back</h3>
+<input type="email"id="email"placeholder="email(e.g...user@test.com)"/>
+<input type="password"id="pass"placeholder="password"(e.g.1234)"/>
+<button onclick="handlelogin()"style="width:100%;margin-top:10px">login</button>
+<p id="msg"style="color:red;margin-top:10px"></p>
+<p style="font-size:12px;color:gray;margin-top:20px">
+valid logins:<br/>
+user@test.com/1234<br/>
+admin@Zepto.com|admin
+</p>
+</div>
+<script src="data.js"></script>
+<script>
+if(localstorage.getItem("User"))window.location.href="products.html";
+function handlelogin(){
+    const emailInput=document.getElementById("email").value;
+    const passInput=document.getElementById("pass").value;
+    const validuser=usersList.find(
+        (user)=>user.email===email|Input&&user.password===passInput);
+        if (validuser){localstorage.setItem("user",validuser.email);
+            window.location.href="products.html";
+        }else{
+            document.getElementById("msg").innertext="Invalid Email or password:";}
+}
+</script>
+</body>
+</html>
+const user list=[
+    {email:"user@test.com",password:"1234"},
+    {email:"admin@Zepto.com",password:"admin"},
+    {email:"vital@gmail.com",password:"vital"},
+];
+const products list=[
+    {
+        id:1,
+        name:"Fresh Avocados(2pcs)",
+        Price:120
+        image:"https://cdn-icons-png.flaticon.com/512/10565/10565572.png",decs:"Butter fruit,rich in healthy fats.",
+    },
+    {
+        id:2,
+        name:"whole wheat Bread;
+        Price:45,
+        image:"https://cdn-icons-png.flaticon.com/512/2271/2271089.png",desc:"Freshly baked whole wheat bread.",
+    },
+    {
+        id:3,
+        name:"cow milk(1L)",
+        Price:70,
+        image:"https://cdn-icons-png.flaticon.com/512/2405/2405451.png",desc:"Pasteurized fresh cow milk.",
+    },
+    {
+        id:4,
+        name:"Dark chocolate",
+        Price:150,
+        image:"https://cdn-icon-png.flaticon.com/512/2553/2553691.png",desc:"70%cocoa Dark chocolate.",
+    },
+];
+body{
+    font-family:"segoe UI",sans-serif;
+    margin:0;
+    background:#fufufu;
+    color:#333;
+}
+container{
+    width:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:8px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+h1,h2,h3{
+    color:#390q5d;
+    margin-bottom:15px;
+}
+button{
+    cursor:pointer;
+    background:#ff3fbc;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    font-weight:bold;
+    transition:0.3s;
+}
+button=hover{
+    background:#d6335c;
+}
+btn-secondary{
+    background:#sss;
+}
+input{
+    padding:12px;
+    width:100%;
+    box-sizing:border-box;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+nav{
+    background:#390a5d;
+    padding:15px 30px;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+nav span{
+    font-size:1.2rem;
+    font-weight:bold;
+}
+grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+    gap:20px;
+}
+card{
+    border:1px solid #eee;
+    padding:15px;
+    text-align:center;
+    border-radius:8px;
+    transition:transform 0.2s;
+}
+card:hover{
+    transform:translate(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.01);
+}
+card img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+    margin-bottom:10px;
+}
+

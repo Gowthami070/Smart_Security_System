@@ -1,0 +1,11 @@
+paho-mqtt
+streamlit
+tensorflow==2.15.0
+torch
+torchvision
+onnxruntime
+cryptography
+numpy
+pandas
+python-dotenv
+opencv-python
